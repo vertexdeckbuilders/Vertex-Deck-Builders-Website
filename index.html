@@ -11,7 +11,9 @@
 <meta property="og:title" content="Vertex Deck Builders | Deck Builder in Kyle, TX">
 <meta property="og:description" content="Wood, composite and pool decks, pergolas and railings in Kyle, Buda, South Austin and Menchaca, Texas.">
 <meta property="og:url" content="https://vertexdeckbuilders.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 30'%3E%3Cpath d='M2 28 L14 6 L20 16 L24 10 L34 28 Z' fill='%23c4702e'/%3E%3Cpath d='M14 6 L18 13 L15 12 L12 14 Z' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/png/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/brand/png/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
@@ -34,7 +36,7 @@ html{scroll-behavior:smooth}
 <!-- NAV -->
 <header style="background: #18232b; color: #fff; padding: 14px max(5vw,16px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
 <a href="#top" style="display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none">
-<svg width="36" height="30" viewBox="0 0 36 30" aria-hidden="true"><path d="M2 28 L14 6 L20 16 L24 10 L34 28 Z" fill="#c4702e"></path><path d="M14 6 L18 13 L15 12 L12 14 Z" fill="#ffffff"></path></svg>
+<svg width="39" height="32" viewBox="4 10 56 46" aria-hidden="true"><path d="M4 10H17L32 34.6V56Z" fill="#ffffff"></path><g fill="#c4702e"><path d="M47 10H50.27L32 40.01V34.64Z"></path><path d="M51.87 10H55.13L32 48V42.64Z"></path><path d="M56.73 10H60L32 56V50.63Z"></path></g></svg>
 <span style="font-family: Archivo, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.01em">Vertex Deck Builders</span>
 </a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font-size: 15px">
@@ -309,7 +311,10 @@ document.getElementById('quote-form').addEventListener('submit', function (e) {
     body: JSON.stringify(data)
   }).then(function (r) { return r.json(); }).then(function (res) {
     if (String(res.success) !== 'true') throw new Error(res.message || 'failed');
-    form.hidden = true;
+    form.reset();
+    btn.textContent = 'Sent!';
+    btn.style.background = '#2f7d4f';
+    btn.style.cursor = 'default';
     document.getElementById('thanks').hidden = false;
   }).catch(function () {
     err.hidden = false;

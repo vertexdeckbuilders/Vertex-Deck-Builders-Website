@@ -267,7 +267,7 @@ html{scroll-behavior:smooth}
 </div>
 <div style="flex: 1.2 1 420px; min-width: 0; background: #fff; color: #18232b; border-radius: 12px; padding: clamp(22px,3vw,36px)">
 <div id="thanks" hidden style="padding: 40px 0; text-align: center"><h3 style="font-size: 26px">Thanks — we got your request.</h3><p style="color: #4a5862; margin: 10px 0 0">We'll reach out within one business day.</p></div>
-<form id="quote-form" action="https://formsubmit.co/vertexdeckbuilders@gmail.com" method="POST" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<form id="quote-form" action="https://formsubmit.co/a7e46c03214606cd0f7076ec6b8e0c6c" method="POST" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
 <input type="hidden" name="_subject" value="New quote request from vertexdeckbuilders.com">
 <input type="hidden" name="_template" value="table">
 <p hidden><label>Leave this empty: <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
@@ -305,7 +305,7 @@ document.getElementById('quote-form').addEventListener('submit', function (e) {
   btn.disabled = true;
   btn.textContent = 'Sending…';
   var data = Object.fromEntries(new FormData(form).entries());
-  fetch('https://formsubmit.co/ajax/vertexdeckbuilders@gmail.com', {
+  fetch('https://formsubmit.co/ajax/a7e46c03214606cd0f7076ec6b8e0c6c', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
     body: JSON.stringify(data)
